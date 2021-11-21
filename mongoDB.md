@@ -1,5 +1,5 @@
-mongooseのModelの定義はmodelファイルで行う。<br/>
-でなければoverwriteのエラーが出る。<br/>
+I needed to define the Model of mongoose in model file.
+Otherwise, I encounter an overwrite error.<br/>
 https://stackoverflow.com/a/19051909<br/>
 
 I didn't include DB name.<br/>
